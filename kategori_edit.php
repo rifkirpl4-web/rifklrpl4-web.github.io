@@ -1,0 +1,3 @@
+<?php include 'header.php'; $id=$_GET['id']; $d=mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM tb_kategori WHERE id_kategori='$id'"));
+if(isset($_POST['update'])){ mysqli_query($conn,"UPDATE tb_kategori SET nama_kategori='$_POST[nama]', harga_per_kg='$_POST[harga]' WHERE id_kategori='$id'"); header("Location: kategori_index.php"); } ?>
+<h2>Edit Kategori</h2><form method="POST"><input name="nama" value="<?= $d['nama_kategori'] ?>"><input name="harga" value="<?= $d['harga_per_kg'] ?>"><button class="btn" name="update">Update</button></form></div>

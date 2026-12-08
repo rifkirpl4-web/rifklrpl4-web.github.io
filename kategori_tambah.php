@@ -1,0 +1,3 @@
+<?php include 'header.php';
+if(isset($_POST['simpan'])){ mysqli_query($conn,"INSERT INTO tb_kategori (nama_kategori, harga_per_kg) VALUES ('$_POST[nama]','$_POST[harga]')"); header("Location: kategori_index.php"); } ?>
+<h2>Tambah Kategori</h2><form method="POST"><input name="nama" placeholder="Nama Kategori" required><input name="harga" type="number" placeholder="Harga per Kg" required><button class="btn" name="simpan">Simpan</button></form></div>

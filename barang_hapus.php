@@ -1,0 +1,1 @@
+<?php include 'koneksi.php'; mysqli_query($conn,"DELETE FROM tb_barang WHERE id_barang='$_GET[id]'"); header("Location: barang_index.php"); ?>
